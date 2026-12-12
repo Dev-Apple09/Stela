@@ -25,7 +25,7 @@ This codebase is an **early-stage research prototype** and is **not** a daily-dr
 * **RAM:** 8 GB minimum (16 GB+ recommended)
 * **GPU:** Supported NVIDIA GPU (GTX 16-series / RTX 20-series or newer) for hardware graphics translation
 * **Firmware:** UEFI-capable motherboard (CSM / Legacy BIOS disabled)
-
+* **Operating system: Windows 11 24H2 or newer, Windows 10 accepted*
 ## Building from Source
 
 ### Prerequisites
