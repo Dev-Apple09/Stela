@@ -1,7 +1,7 @@
 
 # Stela
 
-> **Disclaimer:** This is an independent community archive and fork of Stela. It is not affiliated with, maintained by, or endorsed by the original author.
+
 
 **Stela** is an experimental, open-source UEFI boot layer and dynamic translation environment written in Rust, designed to boot and run Apple Silicon (`arm64` / `arm64e`) macOS on standard `x86-64` PC hardware.
 
