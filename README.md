@@ -35,9 +35,7 @@ This codebase is an **early-stage research prototype** and is **not** a daily-dr
 
 ### Build Steps
 ```bash
-# Clone this repository
-git clone https://github.com<YOUR-USERNAME>/<YOUR-REPO-NAME>.git
-cd <YOUR-REPO-NAME>
+
 
 # Install required UEFI target (if not already installed)
 rustup target add x86_64-unknown-uefi
